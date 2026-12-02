@@ -1,9 +1,16 @@
 <h1 align="left">Hi 👋! My name is Alejandro and I'm a Colombian web developer.</h1>
 
-<p align="left"><i>¡Hola! Soy Alejandro, desarrollador web colombiano. 🇨🇴 Español · 🇺🇸 English</i></p>
+<p align="left"><i>También hablo español, así que puedes escribirme en el idioma que prefieras.</i></p>
 
 <p align="left">
 🛜 Currently working on my own website<br>
+🧑🏻‍🎓 Studying Software Engineering at Universidad Distrital Francisco José de Caldas<br>
+👨‍💻 Working as a developer since 2018<br>
+🤖 Lately building apps that use AI APIs like Claude and Gemini<br>
+🌎 Spanish (native) and English
+</p>
+
+<br>
 🧑🏻‍🎓 Studying Software Engineering at Universidad Distrital Francisco José de Caldas<br>
 👨‍💻 Working as a developer since 2018<br>
 🤖 Integrating AI APIs (Claude, Gemini, Cloudflare Workers AI) into web apps<br>
@@ -65,35 +72,32 @@
 
 <br>
 
-<h2 align="left">🚀 Featured Projects</h2>
+<h2 align="left">🚀 Projects</h2>
 
-### 🍒 Cereza — Cycle tracker & shared calendar (PWA)
-A Spanish-language web app to track the menstrual cycle, keep a personal calendar and share a calendar with your partner. Installable on mobile as a PWA.
-- Privacy by default: health records are private and permissions are enforced server-side with Supabase Row Level Security.
-- Push notifications with the app closed, using Supabase Edge Functions, `pg_cron` and Web Push (VAPID) implemented without third-party libraries.
-- Responsive from 320 px to desktop, with its own design system and automated tests.
+### 🍒 Cereza
+A cycle tracker and calendar for couples, in Spanish. You log your period and symptoms, keep your own calendar and share one with your partner. It installs on your phone as a PWA.
 
-**Stack:** React · TypeScript · Vite · Tailwind CSS · Supabase · Vitest · Vercel &nbsp;·&nbsp; 🔒 *Private repository*
+Health records are private by default, and the permissions live in the database (Supabase Row Level Security), not in the app. Notifications arrive even with the app closed: a `pg_cron` job calls an Edge Function that encrypts and signs each push message (VAPID) with no third-party library.
 
-### 🏠 Real Estate Website — Client project
-A real estate website with property listings and an admin panel where the client manages properties and contact details on their own.
-- Migrated the data from Google Sheets to Supabase with Row Level Security; each property's exact address is visible only to admins.
-- Build-time prerendering of every page and property for SEO and WhatsApp/Facebook link previews, plus a generated sitemap.
-- Automatic redeploys: Supabase webhooks trigger Netlify builds whenever the content changes.
+React, TypeScript, Vite, Tailwind CSS, Supabase and Vitest, deployed on Vercel. Private repo.
 
-**Stack:** React · TypeScript · Vite · Tailwind CSS · Supabase · Netlify &nbsp;·&nbsp; 🔒 *Private repository*
+### 🏠 Real estate website (client project)
+A site for a real estate agency, with a property catalog and an admin panel where the client updates listings and contact info on their own. I moved their data from a Google Sheet to Supabase, and the exact address of each property is only visible to admins.
 
-### 👕 Casa Lino — AI virtual try-on
-A clothing showroom where you change the model's outfit garment by garment, or upload your own photo and see the outfit generated on you.
-- Express backend that keeps API keys off the client, with interchangeable try-on providers (Cloudflare Workers AI with FLUX.2, Gemini and an offline mock).
-- AI stylist powered by Claude with vision and structured output, which suggests three outfits for an occasion.
-- Cost-aware generation: hash-based caching, chained partial outfits, server-side background removal and quota pausing, covered by tests.
+Every page is prerendered at build time, so Google can index it and WhatsApp shows a proper preview when someone shares a link. When the client saves a change, a Supabase webhook starts a new build on Netlify.
 
-**Stack:** React · TypeScript · Vite · Tailwind CSS · Express · Claude API · Vitest
+React, TypeScript, Vite, Tailwind CSS and Supabase, deployed on Netlify. Private repo.
 
-### 📚 Other repositories
-- [**Dashboard**](https://github.com/AlejoMesaC/Dashboard): invoices dashboard built while following the official Next.js App Router course (Next.js · TypeScript · Tailwind CSS · NextAuth · PostgreSQL).
-- [**Trabajo-Final-Poo**](https://github.com/AlejoMesaC/Trabajo-Final-Poo): final project for my Object-Oriented Programming course, modeling Pokémon types in Java.
+### 👕 Casa Lino
+An online clothing showroom. You change the model's clothes one piece at a time, or upload a photo of yourself and see the outfit on you. The images come from FLUX.2 on Cloudflare Workers AI (Gemini works too), and an Express server keeps the API keys out of the browser. There's also a stylist built on Claude that suggests three outfits for whatever occasion you type.
+
+Each generated image costs money, so results are cached and an outfit only gets generated if you stay on it for a second and a half.
+
+React, TypeScript, Vite, Tailwind CSS, Express and Vitest.
+
+### 📚 Older repos
+- [Dashboard](https://github.com/AlejoMesaC/Dashboard): the invoices dashboard from the official Next.js App Router course (Next.js, TypeScript, Tailwind CSS, NextAuth, PostgreSQL).
+- [Trabajo-Final-Poo](https://github.com/AlejoMesaC/Trabajo-Final-Poo): my final project for Object-Oriented Programming at university, a Java model of Pokémon types.
 
 <br>
 
