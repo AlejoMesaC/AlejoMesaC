@@ -11,13 +11,6 @@
 </p>
 
 <br>
-🧑🏻‍🎓 Studying Software Engineering at Universidad Distrital Francisco José de Caldas<br>
-👨‍💻 Working as a developer since 2018<br>
-🤖 Integrating AI APIs (Claude, Gemini, Cloudflare Workers AI) into web apps<br>
-🌎 Bilingual: Spanish (native) and English
-</p>
-
-<br>
 
 <h2 align="left">💻 Tech Stack</h2>
 
